@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+evidencia_llm_*.json
+evidencia_humana_*.json
+oraculo_audit_ledger.jsonl
